@@ -1,0 +1,300 @@
+Screen {
+    background: #0b0b0b;
+    color: #e6e6e6;
+}
+
+#home-body {
+    height: 1fr;
+    width: 1fr;
+}
+
+#home {
+    height: 1fr;
+    width: 1fr;
+}
+
+#tagline {
+    height: auto;
+    width: 84;
+    max-width: 92%;
+    content-align: center top;
+    color: #8a8a8a;
+}
+
+#home-prompt {
+    height: auto;
+    width: 1fr;
+    align-horizontal: center;
+}
+
+CommandSidebar {
+    width: 32;
+    height: 1fr;
+    background: #141414;
+    padding: 1 1;
+    display: none;
+}
+
+.sidebar-row {
+    height: 1;
+}
+
+.sidebar-row.-selected {
+    background: #222222;
+}
+
+#home-center {
+    height: 1fr;
+    align: center middle;
+}
+
+#logo {
+    height: auto;
+    width: 84;
+    max-width: 92%;
+    content-align: center top;
+    margin-bottom: 1;
+}
+
+.prompt-box {
+    width: 84;
+    max-width: 92%;
+    height: auto;
+    background: transparent;
+}
+
+.prompt-field {
+    width: 1fr;
+    height: auto;
+    background: transparent;
+    border: none;
+    border-left: heavy #4f8cff;
+    padding: 0;
+}
+
+.prompt-surface {
+    width: 1fr;
+    height: auto;
+    background: #1a1a1a;
+    padding: 1 2 0 2;
+}
+
+.prompt-surface:focus-within {
+    background: #1d1d1d;
+}
+
+.slash-menu {
+    width: 1fr;
+    height: auto;
+    max-height: 10;
+    background: transparent;
+    border-left: heavy #484848;
+    padding: 0;
+    display: none;
+}
+
+.slash-panel {
+    width: 1fr;
+    height: auto;
+    background: #1a1a1a;
+}
+
+.slash-option {
+    height: 1;
+    padding: 0 1;
+}
+
+.slash-option.-selected {
+    background: #f5a97f;
+}
+
+.prompt-input {
+    width: 1fr;
+    background: transparent;
+    color: #f0f0f0;
+    height: 1;
+    padding: 0;
+}
+
+.prompt-input .input--placeholder {
+    color: #8a8a8a;
+}
+
+.prompt-meta {
+    height: 1;
+    margin-top: 1;
+}
+
+#home-meta {
+    width: 84;
+    max-width: 92%;
+    height: 1;
+    margin-top: 1;
+}
+
+#home-meta .cwd {
+    width: 1fr;
+    color: #8a8a8a;
+    text-wrap: nowrap;
+}
+
+#home-meta .hints {
+    width: auto;
+    color: #8a8a8a;
+}
+
+#home-status {
+    height: 1;
+    padding: 0 1;
+    margin-top: 1;
+    margin-bottom: 1;
+}
+
+#home-status .status-left {
+    width: 1fr;
+}
+
+#home-status .status-right {
+    width: auto;
+    color: #8a8a8a;
+}
+
+#menu-bar {
+    height: 1;
+    background: #141414;
+    color: #808080;
+    padding: 0 1;
+}
+
+#chat-body {
+    height: 1fr;
+    width: 1fr;
+    margin-bottom: 1;
+}
+
+#chat-main {
+    width: 1fr;
+    height: 1fr;
+}
+
+#transcript {
+    height: 1fr;
+    padding: 1 2 0 2;
+    scrollbar-size-vertical: 1;
+}
+
+.user-message {
+    width: 1fr;
+    height: auto;
+    background: #141414;
+    border-left: heavy #4f8cff;
+    padding: 1 2;
+    margin: 0 0 1 0;
+}
+
+.thought-block {
+    height: auto;
+    margin: 0 0 1 3;
+    border-left: heavy #141414;
+    padding-left: 1;
+}
+
+.tool-block {
+    width: 1fr;
+    height: auto;
+    background: #141414;
+    padding: 1 2;
+    margin: 0 0 1 0;
+}
+
+.assistant-block {
+    height: auto;
+    margin: 0 0 1 3;
+}
+
+.usage-line {
+    height: auto;
+    margin: 0 0 1 3;
+}
+
+.error-block {
+    height: auto;
+    margin: 0 0 1 3;
+}
+
+#chat-main .prompt-box {
+    width: 1fr;
+    max-width: 100%;
+    margin: 0 1 0 2;
+}
+
+#chat-meta {
+    height: 1;
+    padding: 0 1 0 2;
+    margin-top: 1;
+}
+
+#chat-meta .cwd {
+    width: 1fr;
+    color: #8a8a8a;
+    text-wrap: nowrap;
+}
+
+#chat-meta .usage-mini {
+    width: auto;
+    color: #8a8a8a;
+    margin-right: 2;
+}
+
+#chat-meta .hints {
+    width: auto;
+    color: #8a8a8a;
+}
+
+#sidebar {
+    width: 34;
+    height: 1fr;
+    background: #141414;
+    padding: 1 1;
+}
+
+#sidebar-title {
+    height: auto;
+    color: #f0f0f0;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+.sidebar-section {
+    height: auto;
+    margin-bottom: 1;
+}
+
+.section-title {
+    height: 1;
+    text-style: bold;
+    color: #f0f0f0;
+}
+
+.muted {
+    color: #8a8a8a;
+}
+
+.mcp-row {
+    height: 1;
+    width: 1fr;
+}
+
+.mcp-row #mcp-name {
+    width: 1fr;
+}
+
+.mcp-row #mcp-status {
+    width: auto;
+}
+
+#sidebar-cwd {
+    dock: bottom;
+    height: 1;
+    color: #8a8a8a;
+}

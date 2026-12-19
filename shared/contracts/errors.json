@@ -1,0 +1,66 @@
+{
+  "codes": [
+    {
+      "code": "INVALID_REQUEST",
+      "scope": "http",
+      "http_status": 400,
+      "retriable": false,
+      "message": "Request parameters or body are invalid."
+    },
+    {
+      "code": "UNSUPPORTED_PROTOCOL_VERSION",
+      "scope": "http",
+      "http_status": 400,
+      "retriable": false,
+      "message": "Unsupported AG-UI protocol version."
+    },
+    {
+      "code": "THREAD_NOT_FOUND",
+      "scope": "http",
+      "http_status": 404,
+      "retriable": false,
+      "message": "The requested thread does not exist."
+    },
+    {
+      "code": "THREAD_EXISTS",
+      "scope": "http",
+      "http_status": 409,
+      "retriable": false,
+      "message": "The requested thread already exists."
+    },
+    {
+      "code": "THREAD_BUSY",
+      "scope": "http",
+      "http_status": 409,
+      "retriable": true,
+      "message": "The thread already has an active run."
+    },
+    {
+      "code": "RUN_NOT_FOUND",
+      "scope": "http",
+      "http_status": 404,
+      "retriable": false,
+      "message": "The requested run does not exist."
+    },
+    {
+      "code": "RUN_EXISTS",
+      "scope": "http",
+      "http_status": 409,
+      "retriable": false,
+      "message": "The requested run already exists."
+    },
+    {
+      "code": "PROVIDER_ERROR",
+      "scope": "run_error",
+      "retriable": true,
+      "message": "The model provider failed to respond."
+    },
+    {
+      "code": "INTERNAL_ERROR",
+      "scope": "both",
+      "http_status": 500,
+      "retriable": false,
+      "message": "An unexpected server error occurred."
+    }
+  ]
+}

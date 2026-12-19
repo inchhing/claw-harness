@@ -1,0 +1,88 @@
+{
+  "description": "AG-UI 1.0 HTTP + SSE 示例：步骤级工具调用与 Token 级最终回答。",
+  "request": {
+    "threadId": "thread_0001",
+    "runId": "run_0001",
+    "protocolVersion": "1.0",
+    "messages": [
+      {
+        "id": "msg_0001",
+        "role": "user",
+        "content": "搜索 claw，然后告诉我结果。"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "RUN_STARTED",
+      "threadId": "thread_0001",
+      "runId": "run_0001",
+      "protocolVersion": "1.0"
+    },
+    {
+      "type": "STEP_STARTED",
+      "stepName": "search"
+    },
+    {
+      "type": "TOOL_CALL_START",
+      "toolCallId": "call_0001",
+      "toolCallName": "search",
+      "parentMessageId": "msg_0002"
+    },
+    {
+      "type": "TOOL_CALL_ARGS",
+      "toolCallId": "call_0001",
+      "delta": "{\"query\":\"claw\"}"
+    },
+    {
+      "type": "TOOL_CALL_END",
+      "toolCallId": "call_0001"
+    },
+    {
+      "type": "TOOL_CALL_RESULT",
+      "messageId": "msg_0003",
+      "toolCallId": "call_0001",
+      "content": "found 1 result",
+      "role": "tool"
+    },
+    {
+      "type": "STEP_FINISHED",
+      "stepName": "search"
+    },
+    {
+      "type": "TEXT_MESSAGE_START",
+      "messageId": "msg_0004",
+      "role": "assistant"
+    },
+    {
+      "type": "TEXT_MESSAGE_CONTENT",
+      "messageId": "msg_0004",
+      "delta": "找到"
+    },
+    {
+      "type": "TEXT_MESSAGE_CONTENT",
+      "messageId": "msg_0004",
+      "delta": " 1 条结果。"
+    },
+    {
+      "type": "TEXT_MESSAGE_END",
+      "messageId": "msg_0004"
+    },
+    {
+      "type": "RUN_FINISHED",
+      "threadId": "thread_0001",
+      "runId": "run_0001",
+      "outcome": {
+        "type": "success"
+      },
+      "usage": [
+        {
+          "provider": "openai",
+          "model": "gpt-4o-mini",
+          "inputTokens": 12,
+          "outputTokens": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"name": "claw-harness",
+			"path": "."
+		},
+		{
+			"name": "server",
+			"path": "server"
+		},
+		{
+			"name": "terminal",
+			"path": "client/terminal"
+		},
+		{
+			"name": "android",
+			"path": "client/android"
+		}
+	]
+}

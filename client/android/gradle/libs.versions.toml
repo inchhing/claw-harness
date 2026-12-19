@@ -1,0 +1,50 @@
+[versions]
+agp = "9.5.3"
+kotlin = "2.3.21"
+composeMultiplatform = "1.12.0"
+agui = "0.3.0"
+
+coreKtx = "1.10.1"
+junit = "4.13.2"
+junitVersion = "1.1.5"
+espressoCore = "3.5.1"
+appcompat = "1.6.1"
+material = "1.10.0"
+activityCompose = "1.13.0"
+kotlinxSerialization = "1.13.0"
+kotlinxCoroutines = "1.11.0"
+# kotlin-client 0.4.1 (pulled by agui-agent 0.3.0) pins ktor 3.2.4; keep them in step.
+ktor = "3.2.4"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
+
+# Compile-visible ktor types (HttpClient) are referenced from kotlin-client signatures but only
+# declared runtime-scoped there, so the compiler needs them on the classpath explicitly.
+ktor-client-core = { group = "io.ktor", name = "ktor-client-core", version.ref = "ktor" }
+ktor-client-android = { group = "io.ktor", name = "ktor-client-android", version.ref = "ktor" }
+ktor-client-content-negotiation = { group = "io.ktor", name = "ktor-client-content-negotiation", version.ref = "ktor" }
+ktor-serialization-kotlinx-json = { group = "io.ktor", name = "ktor-serialization-kotlinx-json", version.ref = "ktor" }
+
+# AG-UI: the three modules must stay on one version. Mixing 0.2.0 with 0.3.0 pulls two
+# kotlinx-datetime versions onto the classpath and the first event timestamp throws
+# NoClassDefFoundError.
+agui-material3 = { group = "dev.ynagai.agui", name = "agui-material3", version.ref = "agui" }
+agui-agent = { group = "dev.ynagai.agui", name = "agui-agent", version.ref = "agui" }
+agui-markdown = { group = "dev.ynagai.agui", name = "agui-markdown", version.ref = "agui" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }

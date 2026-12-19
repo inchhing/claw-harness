@@ -1,0 +1,29 @@
+[project]
+name = "claw-harness"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "inchh", email = "3030797158@qq.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ag-ui-protocol>=1.0.0",
+    "fastapi>=0.168.3",
+    "mcp>=2.3.0",
+    "pop-framework>=1.2.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+claw-harness = "claw_harness:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
